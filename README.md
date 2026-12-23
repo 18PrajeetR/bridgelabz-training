@@ -1,1 +1,1 @@
-# CG_Training_Repo
+Bridgelabz-Training
